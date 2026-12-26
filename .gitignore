@@ -75,6 +75,7 @@ make_core.py
 .history/
 *-backups/
 *.kicad_prl
+fp-info-cache
 
 # Makefile generated 
 *_mapped.*
