@@ -71,9 +71,10 @@ ipcore_dir/tmp/
 # special scripts
 make_core.py
 
-# kicad backups
+# kicad backups and local view settings
 .history/
 *-backups/
+*.kicad_prl
 
 # Makefile generated 
 *_mapped.*
