@@ -8281,6 +8281,17 @@
 				)
 			)
 		)
+		(property "HighlightPins" "16,38,39"
+			(at 128.27 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "7"
 			(uuid "2b3ebbde-700a-42b4-ab1d-075a53c2e7cb")
 		)
@@ -8473,6 +8484,17 @@
 			)
 		)
 		(property "Description" "test point"
+			(at 255.27 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "HighlightPins" "1"
 			(at 255.27 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -9649,6 +9671,17 @@
 				)
 			)
 		)
+		(property "HighlightPins" "13,14,15"
+			(at 214.63 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "3c671044-2b4e-4928-928b-832239a78915")
 		)
@@ -10236,6 +10269,17 @@
 			)
 		)
 		(property "Description" "test point"
+			(at 255.27 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "HighlightPins" "1"
 			(at 255.27 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -11003,6 +11047,17 @@
 					(size 1.27 1.27)
 				)
 				(justify bottom)
+			)
+		)
+		(property "HighlightPins" "6,7,8,9"
+			(at 238.76 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "10"
@@ -11809,6 +11864,17 @@
 			)
 		)
 		(property "Description" "test point"
+			(at 255.27 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "HighlightPins" "1"
 			(at 255.27 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -13053,6 +13119,17 @@
 		)
 		(property "Description" ""
 			(at 43.18 33.02 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "HighlightPins" "3,4,5,6,7,8,10,11,13,14,15,16,17,18,19,20,21,23,24"
+			(at 43.18 33.02 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

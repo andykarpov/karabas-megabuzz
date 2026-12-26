@@ -236,6 +236,18 @@
 				)
 			)
 		)
+		(property "HighlightPins" "1"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "97ad12f7-d2fc-4aa3-9a4e-af7580f715dc")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
 		(path "/13ede702-d735-4dea-a3c9-12f9e8dd6d62/2822c1aa-27e0-40b5-aeae-2f4dab09e55a")
 		(sheetname "/VU/")
@@ -530,6 +542,18 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "8205e0fa-4c89-4c51-b17f-91bdbd346772")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "HighlightPins" "1"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "aa416da1-5022-4727-89ae-4786f7a6aa39")
 			(effects
 				(font
 					(size 1 1)
@@ -1110,6 +1134,18 @@
 				)
 			)
 		)
+		(property "HighlightPins" "1"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "aeb2154a-7550-40dd-893f-5ffd8475db07")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
 		(path "/13ede702-d735-4dea-a3c9-12f9e8dd6d62/dc1e863a-4b4b-40c8-a5a7-94bfd1c139c8")
 		(sheetname "/VU/")
@@ -1392,6 +1428,18 @@
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "45d49c8c-f584-404f-92c6-9c23aa2771c3")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "HighlightPins" "13,14,15"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8fcd0938-649b-498b-a698-4d4a4c9206ed")
 			(effects
 				(font
 					(size 1 1)
@@ -1936,6 +1984,18 @@
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "41f4be43-50c6-4cb6-a14a-88cdd5a7f1ea")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "HighlightPins" "2,3,4,5,6,7,8,9"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "53ee17b3-edbc-4d88-a5dd-df61db12d07d")
 			(effects
 				(font
 					(size 1 1)
@@ -2499,6 +2559,18 @@
 				)
 			)
 		)
+		(property "HighlightPins" "1"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "41b2bd2a-a48c-42ea-9b6c-b96595de99ac")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
 		(path "/13ede702-d735-4dea-a3c9-12f9e8dd6d62/c2d1aedd-a865-46f4-8f0d-c05d1a62e008")
 		(sheetname "/VU/")
@@ -2975,6 +3047,18 @@
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "9345b579-1377-47f6-873b-d6468bf85eba")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "HighlightPins" "16,38,39"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "14378f98-2015-46fb-9d6c-2836c51970ad")
 			(effects
 				(font
 					(size 1 1)
@@ -3913,6 +3997,18 @@
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "1456b8cf-9b04-4ad5-b5a4-9bf60de57def")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "HighlightPins" "1,2,3,4,5"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f5616cbf-a32a-480c-82e0-5e89d8a8b5be")
 			(effects
 				(font
 					(size 1 1)
@@ -4954,6 +5050,18 @@
 				)
 			)
 		)
+		(property "HighlightPins" "1"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3a55832f-8711-4631-827f-a762926f1423")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
 		(path "/13ede702-d735-4dea-a3c9-12f9e8dd6d62/2f479fc7-6cb0-49b4-aeae-2eb3426c14ad")
 		(sheetname "/VU/")
@@ -5169,6 +5277,18 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "c745c226-cbe2-481f-9adb-dd01a9a11b6f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "HighlightPins" "1"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "873ce7ec-0f49-4aa9-bf1b-256172a3ab71")
 			(effects
 				(font
 					(size 1 1)
@@ -6084,6 +6204,18 @@
 				)
 			)
 		)
+		(property "HighlightPins" "1"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9b1ae2d2-a398-4660-a21c-6096d3401f84")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
 		(path "/13ede702-d735-4dea-a3c9-12f9e8dd6d62/02ee71a5-2b6b-4c8b-a08d-d7159e362f76")
 		(sheetname "/VU/")
@@ -6554,6 +6686,18 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "HighlightPins" "3,4,5,8,24"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "71e5fd07-83e0-44f8-9369-d079a4588d38")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -7229,6 +7373,18 @@
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "5a9766a2-9971-4576-99d2-6b412d9d2242")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "HighlightPins" "1,2,3,5,6,7"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "20fb391c-9971-4cc4-87a6-a290010c91da")
 			(effects
 				(font
 					(size 1 1)
@@ -8963,6 +9119,18 @@
 				)
 			)
 		)
+		(property "HighlightPins" "1"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1a70530c-fc5a-468d-9af3-7222684c03f9")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
 		(path "/13ede702-d735-4dea-a3c9-12f9e8dd6d62/2e895f33-9681-44a4-ab62-3ee6b6b63440")
 		(sheetname "/VU/")
@@ -9245,6 +9413,18 @@
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "8559b253-0b14-4510-bb01-1ebe628a9393")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "HighlightPins" "1,2,3,4,5,6,7,8,9,11,16,17,18,19,20,21,22,23,24,25,28,29,31,33,35,38,40,42,44,45,48"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f4a7e534-3c34-4c15-a92f-7e3fd0a665b6")
 			(effects
 				(font
 					(size 1 1)
@@ -13807,6 +13987,18 @@
 				)
 			)
 		)
+		(property "HighlightPins" "1"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2946f19d-4598-42d6-9d8a-487198cf5d22")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
 		(path "/13ede702-d735-4dea-a3c9-12f9e8dd6d62/dda76bb1-85dc-440b-a990-11eef2311758")
 		(sheetname "/VU/")
@@ -14266,6 +14458,18 @@
 				)
 			)
 		)
+		(property "HighlightPins" "1"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1181d689-eb73-462d-b9c4-79f88b23b132")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
 		(path "/13ede702-d735-4dea-a3c9-12f9e8dd6d62/b5013a8d-f67c-417c-9095-6d23ccf7577e")
 		(sheetname "/VU/")
@@ -14628,6 +14832,18 @@
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "cee95394-0518-49e1-9887-d126911d5da2")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "HighlightPins" "2,3,4,5,6,7,8,9"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a9c5a21f-973f-4173-9bf0-0a8985386478")
 			(effects
 				(font
 					(size 1 1)
@@ -15112,6 +15328,18 @@
 				)
 			)
 		)
+		(property "HighlightPins" "1"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "fc580aed-7d84-4eab-bfe0-e01ccf3bf21b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
 		(path "/13ede702-d735-4dea-a3c9-12f9e8dd6d62/6e0dc67e-bb3e-4e28-9f4a-2e3b91db8d65")
 		(sheetname "/VU/")
@@ -15316,6 +15544,18 @@
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "58fbc476-f5e7-41ed-aaf8-03c9babbd08f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "HighlightPins" "1,3,5,9"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "632c07e9-00a1-4565-8393-f4c740c6df40")
 			(effects
 				(font
 					(size 1 1)
@@ -15666,6 +15906,18 @@
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "05a89cc5-edb4-4de7-bbcd-024f8bf54dbe")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "HighlightPins" "2,3,4,5,6,7,8,9"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7eafcb6b-439d-4c23-ab4e-4bfeb0a920a7")
 			(effects
 				(font
 					(size 1 1)
@@ -16150,6 +16402,18 @@
 				)
 			)
 		)
+		(property "HighlightPins" "1"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "533d0c34-f75b-4d62-875c-4eb193a9d975")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
 		(path "/13ede702-d735-4dea-a3c9-12f9e8dd6d62/49b51565-f643-4522-8b5e-b8e3ae7e0ddc")
 		(sheetname "/VU/")
@@ -16353,6 +16617,18 @@
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "9045da01-0d6b-4601-91f5-ccacf3a13460")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "HighlightPins" "9"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "cc9d7249-c18b-4ed7-a0fe-5dae30e80103")
 			(effects
 				(font
 					(size 1 1)
@@ -16795,6 +17071,18 @@
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "7d897bfe-66f1-4bc7-9572-dbd3273256e1")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "HighlightPins" "2,3,4,5,6,7,8,9"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e67e448a-00aa-4c2d-bd42-9449ac7961e4")
 			(effects
 				(font
 					(size 1 1)
@@ -17437,6 +17725,18 @@
 				)
 			)
 		)
+		(property "HighlightPins" "1"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5dddb546-801b-44a0-833a-bdac4819c9e1")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
 		(path "/13ede702-d735-4dea-a3c9-12f9e8dd6d62/0fc0eccc-2cd7-4b51-9847-43073b3f85d2")
 		(sheetname "/VU/")
@@ -17879,6 +18179,18 @@
 				)
 			)
 		)
+		(property "HighlightPins" "1"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ef836ccd-c153-431b-8ec2-b865abf0d6e3")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/a77194fc-ca19-4517-bedf-8e23f2668329/d30e64e0-6525-4f80-ade8-65e916870455")
 		(sheetname "/Interfaces/")
 		(sheetfile "interfaces.kicad_sch")
@@ -18231,6 +18543,18 @@
 				)
 			)
 		)
+		(property "HighlightPins" "1"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "06fb2bab-8726-4085-9e57-8e9627ccb69c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
 		(path "/13ede702-d735-4dea-a3c9-12f9e8dd6d62/c1af0a6c-f26f-405e-a808-c451cef766ab")
 		(sheetname "/VU/")
@@ -18453,6 +18777,18 @@
 				)
 			)
 		)
+		(property "HighlightPins" "1"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d292775f-6154-4b71-aa6c-86740e65146f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
 		(path "/13ede702-d735-4dea-a3c9-12f9e8dd6d62/b80e9e4a-5b3f-4dd1-8b5f-cb009b51f492")
 		(sheetname "/VU/")
@@ -18668,6 +19004,18 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "c89d2ab9-76a8-4ff1-9bcc-8f20126a2c89")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "HighlightPins" "1"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a615ded4-646a-4964-8966-43c69ab13de8")
 			(effects
 				(font
 					(size 1 1)
@@ -20565,6 +20913,19 @@
 				(justify mirror)
 			)
 		)
+		(property "HighlightPins" "1"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "dd70339e-079f-4e5a-a177-0bc7033d18fd")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "Pin* Test*")
 		(path "/e7252a15-61a8-4bf7-9e14-907719ec721b/9e0485b6-4151-4f7e-af0a-fcea7fe2a2e3")
 		(sheetname "/FPGA2/")
@@ -21185,6 +21546,19 @@
 				(justify mirror)
 			)
 		)
+		(property "HighlightPins" "2"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "67e0615b-7623-4365-9146-3fb07c58a0ba")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/1e8895c3-e3b5-42cc-af15-9e85b0da5705/b50e44ae-c1a4-455f-9d22-fc5e01dd1a5d")
 		(sheetname "/Audio/")
@@ -21715,6 +22089,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "HighlightPins" "1"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "45c605f1-a734-4a14-abd4-94a4aa5acf84")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 				(justify mirror)
@@ -22495,6 +22882,19 @@
 				(justify mirror)
 			)
 		)
+		(property "HighlightPins" "1"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "c1cb09ec-7e38-4284-8d1c-6bdce62055f7")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "Pin* Test*")
 		(path "/338c6fab-4b19-4839-a5d3-260e091aa8ad/389aaff2-3d8c-43e3-bff2-6a5ed4ded7e2")
 		(sheetname "/FPGA1/")
@@ -22935,6 +23335,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "HighlightPins" "1"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "8c86bdcb-35ce-4df6-86cc-cb9f239b047b")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 				(justify mirror)
@@ -24540,6 +24953,19 @@
 				(justify mirror)
 			)
 		)
+		(property "HighlightPins" "1"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "5159fb75-69d2-4ce6-bd72-f048e3ccb146")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "Pin* Test*")
 		(path "/e7252a15-61a8-4bf7-9e14-907719ec721b/8d3e2b62-a10a-4395-8532-8786519c5f32")
 		(sheetname "/FPGA2/")
@@ -24655,6 +25081,19 @@
 				(justify mirror)
 			)
 		)
+		(property "HighlightPins" "1"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "1681abdb-ef3f-4cfb-b69c-570eafbe0c31")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "Pin* Test*")
 		(path "/e7252a15-61a8-4bf7-9e14-907719ec721b/b8577640-efc0-4596-a674-3afeeea8b17c")
 		(sheetname "/FPGA2/")
@@ -24765,6 +25204,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "HighlightPins" "1"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "9e431cc7-30ca-4094-b4f7-1b76ddd7c03b")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 				(justify mirror)
@@ -25885,6 +26337,19 @@
 				(justify mirror)
 			)
 		)
+		(property "HighlightPins" "2"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "0baaf861-4907-4aa7-862d-7b1d8892f442")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/1e8895c3-e3b5-42cc-af15-9e85b0da5705/229c5515-d39c-47a0-8e3a-30ee67fae2d5")
 		(sheetname "/Audio/")
@@ -26035,6 +26500,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "HighlightPins" "1"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "1ec4fef5-29ab-4609-9f51-53414940488b")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 				(justify mirror)
@@ -26322,6 +26800,19 @@
 			(layer "B.SilkS")
 			(hide yes)
 			(uuid "8e6ce486-e24a-421a-ac45-7c9e6df1506f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "HighlightPins" "2"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "e74b57b9-762d-46af-81cc-db883fe1f253")
 			(effects
 				(font
 					(size 1 1)
@@ -27155,6 +27646,19 @@
 				(justify mirror)
 			)
 		)
+		(property "HighlightPins" "2"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "76edd3c7-42d8-4642-8e1e-e894ed3665a3")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/1e8895c3-e3b5-42cc-af15-9e85b0da5705/38ba99fe-a623-4fcf-859b-4d656fd55d05")
 		(sheetname "/Audio/")
@@ -27807,6 +28311,19 @@
 			(layer "B.SilkS")
 			(hide yes)
 			(uuid "171ace39-82af-4488-bace-ff0093f42d21")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "HighlightPins" "2"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "e4606aec-9d3f-4331-b6fc-09a0c75b113b")
 			(effects
 				(font
 					(size 1 1)
@@ -28475,6 +28992,19 @@
 				(justify mirror)
 			)
 		)
+		(property "HighlightPins" "2"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "bbcdc71e-0ce4-4cad-a894-2a771edb49c9")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/e7252a15-61a8-4bf7-9e14-907719ec721b/7e73323d-c553-4e3c-8394-e9b1d1ed1e47")
 		(sheetname "/FPGA2/")
@@ -28625,6 +29155,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "HighlightPins" "2"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "39c3f189-103b-4d2a-a7d9-0b81ca68dd33")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 				(justify mirror)
@@ -29248,6 +29791,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "HighlightPins" "1"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "224f362d-c6af-4e3f-81b3-52e82b8311b3")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 				(justify mirror)
@@ -30028,6 +30584,19 @@
 				(justify mirror)
 			)
 		)
+		(property "HighlightPins" "1"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "acba91e1-fa0b-41b3-abca-3316a59f2d9b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "Pin* Test*")
 		(path "/e7252a15-61a8-4bf7-9e14-907719ec721b/de4b2c12-c180-49bc-8815-c8197f8e229c")
 		(sheetname "/FPGA2/")
@@ -30303,6 +30872,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "HighlightPins" "1"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "0332f8af-9ceb-4bad-b229-cfa6e7bda77f")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 				(justify mirror)
@@ -30749,6 +31331,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "HighlightPins" "4"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "b2c346db-46c5-43b4-b413-a0961fd7b954")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 				(justify mirror)
@@ -32031,6 +32626,19 @@
 				(justify mirror)
 			)
 		)
+		(property "HighlightPins" "1"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "5787fdd9-76e6-43fe-8daf-d24ab35d1f43")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/1e8895c3-e3b5-42cc-af15-9e85b0da5705/db7849e0-ad10-46bc-8ba2-239dbfa3a772")
 		(sheetname "/Audio/")
@@ -32188,6 +32796,19 @@
 			(layer "B.SilkS")
 			(hide yes)
 			(uuid "b2481275-3218-479d-a8ee-9531a4fcb029")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "HighlightPins" "2"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "fc1d6c87-c3cb-46f4-9c47-4b2f12739692")
 			(effects
 				(font
 					(size 1 1)
@@ -33061,6 +33682,19 @@
 				(justify mirror)
 			)
 		)
+		(property "HighlightPins" "1"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "9a6d5fca-284c-4c22-94aa-cd8d3addf8b8")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "SOT* SG-*")
 		(path "/a77194fc-ca19-4517-bedf-8e23f2668329/a8c8e825-91bc-4903-bac4-3c770b82ee94")
 		(sheetname "/Interfaces/")
@@ -33330,6 +33964,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "HighlightPins" "1"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "cab2dd3d-8d0c-4cf1-8c40-7a5bc4564600")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 				(justify mirror)
@@ -33940,6 +34587,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "HighlightPins" "1"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "e326eef1-b40e-40db-be25-4fd597f454ba")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 				(justify mirror)
@@ -34885,6 +35545,19 @@
 				(justify mirror)
 			)
 		)
+		(property "HighlightPins" "1"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "bd4999de-dae0-4f71-9999-fe4a269f1a3d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "Pin* Test*")
 		(path "/e7252a15-61a8-4bf7-9e14-907719ec721b/888e5375-ebab-4497-a050-6d076cfa4b8c")
 		(sheetname "/FPGA2/")
@@ -35495,6 +36168,19 @@
 				(justify mirror)
 			)
 		)
+		(property "HighlightPins" "1"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "b0ee9ec4-bcf2-4113-859d-f1c34363d550")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "Pin* Test*")
 		(path "/e7252a15-61a8-4bf7-9e14-907719ec721b/68144cb3-4eda-4016-b981-970d8755dbef")
 		(sheetname "/FPGA2/")
@@ -35989,6 +36675,19 @@
 				(justify mirror)
 			)
 		)
+		(property "HighlightPins" "1"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "7605d00d-ac87-4c61-8ad0-48779688dc87")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "Pin* Test*")
 		(path "/338c6fab-4b19-4839-a5d3-260e091aa8ad/81c9b138-22d8-4cad-8308-12b262f315bb")
 		(sheetname "/FPGA1/")
@@ -36099,6 +36798,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "HighlightPins" "1"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "6900b804-2a7f-43a7-98b1-798d44f8fcd9")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 				(justify mirror)
@@ -36379,6 +37091,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "HighlightPins" "1"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "779fe1cf-2925-4588-a1cd-ded75ebb7f02")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 				(justify mirror)

@@ -9047,6 +9047,17 @@
 				)
 			)
 		)
+		(property "HighlightPins" "1"
+			(at 31.75 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "ac309d4a-ee33-4b0f-a1ec-4221a2effab6")
 		)
@@ -9115,6 +9126,17 @@
 			)
 		)
 		(property "Description" "test point"
+			(at 31.75 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "HighlightPins" "1"
 			(at 31.75 123.19 0)
 			(hide yes)
 			(show_name no)
@@ -10883,6 +10905,17 @@
 				)
 			)
 		)
+		(property "HighlightPins" "1"
+			(at 31.75 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "a37b79a6-feb6-40ca-8161-2d7bf2204543")
 		)
@@ -11105,6 +11138,17 @@
 			)
 		)
 		(property "Description" "test point"
+			(at 142.24 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "HighlightPins" "1"
 			(at 142.24 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -11503,6 +11547,17 @@
 				)
 			)
 		)
+		(property "HighlightPins" "1"
+			(at 142.24 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "b43be078-1331-44a2-b02c-98ffc3c57f50")
 		)
@@ -11804,6 +11859,17 @@
 			)
 		)
 		(property "Description" "test point"
+			(at 142.24 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "HighlightPins" "1"
 			(at 142.24 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -12425,6 +12491,17 @@
 			)
 		)
 		(property "Description" "test point"
+			(at 31.75 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "HighlightPins" "1"
 			(at 31.75 113.03 0)
 			(hide yes)
 			(show_name no)

@@ -8999,6 +8999,17 @@
 				)
 			)
 		)
+		(property "HighlightPins" "1,2,3,4,5"
+			(at 59.69 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "d4b39043-0bca-496e-ba8a-f2e8d586b515")
 		)
@@ -9884,6 +9895,17 @@
 				)
 			)
 		)
+		(property "HighlightPins" "4"
+			(at 240.03 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "d618b697-a300-49b0-805a-0393456cd7cc")
 		)
@@ -10442,6 +10464,17 @@
 				)
 			)
 		)
+		(property "HighlightPins" "2,3,4,5,6,7,8,9"
+			(at 198.12 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "20"
 			(uuid "8f5fa6f1-0f9b-4fa7-84e2-ebe761237d4b")
 		)
@@ -10965,6 +10998,17 @@
 				)
 			)
 		)
+		(property "HighlightPins" "1"
+			(at 43.18 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "6d5cbe10-ebe3-4dee-87d5-52cb7053b43a")
 		)
@@ -11365,6 +11409,17 @@
 				)
 			)
 		)
+		(property "HighlightPins" "2,3,4,5,6,7,8,9"
+			(at 198.12 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "20"
 			(uuid "8837f4c6-34cd-4df0-9e38-45481891ca52")
 		)
@@ -11734,6 +11789,17 @@
 				)
 			)
 		)
+		(property "HighlightPins" "2,3,4,5,6,7,8,9"
+			(at 133.35 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "20"
 			(uuid "e5e95eb1-d964-4ceb-b90f-723b468fd58b")
 		)
@@ -11858,6 +11924,17 @@
 		)
 		(property "Description" ""
 			(at 67.31 179.07 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "HighlightPins" "1"
+			(at 67.31 179.07 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12566,6 +12643,17 @@
 			)
 		)
 		(property "Description" "Octal BUS Transceivers, 3-State outputs"
+			(at 133.35 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "HighlightPins" "2,3,4,5,6,7,8,9"
 			(at 133.35 110.49 0)
 			(hide yes)
 			(show_name no)

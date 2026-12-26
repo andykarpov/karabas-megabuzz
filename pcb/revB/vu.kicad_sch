@@ -1541,6 +1541,17 @@
 				)
 			)
 		)
+		(property "HighlightPins" "1"
+			(at 52.07 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "ce595f27-e9f8-4cd3-8df4-c317ee1237e6")
 		)
@@ -1781,6 +1792,17 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
+			(at 88.9 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "HighlightPins" "1"
 			(at 88.9 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -2119,6 +2141,17 @@
 				)
 			)
 		)
+		(property "HighlightPins" "1"
+			(at 52.07 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "816b0984-71de-4972-b86a-bfb960430a0f")
 		)
@@ -2199,6 +2232,17 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
+			(at 52.07 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "HighlightPins" "1"
 			(at 52.07 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -2376,6 +2420,17 @@
 				)
 			)
 		)
+		(property "HighlightPins" "1"
+			(at 52.07 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "b39fa48d-624a-44eb-bcfe-d975665d0e57")
 		)
@@ -2457,6 +2512,17 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
+			(at 88.9 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "HighlightPins" "1"
 			(at 88.9 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -2557,6 +2623,17 @@
 				)
 			)
 		)
+		(property "HighlightPins" "1"
+			(at 52.07 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "7cd7b34d-c9ce-4878-aa81-d791db1b9d5b")
 		)
@@ -2638,6 +2715,17 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
+			(at 88.9 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "HighlightPins" "1"
 			(at 88.9 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -3054,6 +3142,17 @@
 				)
 			)
 		)
+		(property "HighlightPins" "1"
+			(at 52.07 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "32fa2035-ffc9-4241-b1b7-49f4e7b7d047")
 		)
@@ -3304,6 +3403,17 @@
 				)
 			)
 		)
+		(property "HighlightPins" "1"
+			(at 88.9 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "f618ec03-21a8-4859-8022-e251f4dafea6")
 		)
@@ -3474,6 +3584,17 @@
 				)
 			)
 		)
+		(property "HighlightPins" "1"
+			(at 88.9 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "bf804693-bfd5-4206-b1ac-57c88e46005f")
 		)
@@ -3555,6 +3676,17 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
+			(at 88.9 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "HighlightPins" "1"
 			(at 88.9 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -3736,6 +3868,17 @@
 				)
 			)
 		)
+		(property "HighlightPins" "1"
+			(at 88.9 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "eb076a5c-fbf1-42b8-8eb7-bf373110d7b6")
 		)
@@ -3817,6 +3960,17 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
+			(at 88.9 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "HighlightPins" "1"
 			(at 88.9 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -3996,6 +4150,17 @@
 				)
 			)
 		)
+		(property "HighlightPins" "1"
+			(at 52.07 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "cbaa8a92-0942-480e-ae1c-47677283eebe")
 		)
@@ -4076,6 +4241,17 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
+			(at 52.07 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "HighlightPins" "1"
 			(at 52.07 60.96 0)
 			(hide yes)
 			(show_name no)

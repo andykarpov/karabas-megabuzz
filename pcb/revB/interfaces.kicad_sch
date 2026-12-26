@@ -10829,6 +10829,17 @@
 				)
 			)
 		)
+		(property "HighlightPins" "1"
+			(at 224.79 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "4a1605d9-6c11-42eb-8137-4d1fc8a879bb")
 		)
@@ -11246,6 +11257,17 @@
 				)
 			)
 		)
+		(property "HighlightPins" "5,6,7,8"
+			(at 133.35 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "8"
 			(uuid "1833caa3-180f-4c00-add9-539d6d61f805")
 		)
@@ -11333,6 +11355,17 @@
 			)
 		)
 		(property "Description" ""
+			(at 81.28 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "HighlightPins" "2"
 			(at 81.28 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -11656,6 +11689,17 @@
 				)
 			)
 		)
+		(property "HighlightPins" "1"
+			(at 43.18 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "f834a453-1a4d-48f3-95cb-dc2c8fca59ad")
 		)
@@ -11736,6 +11780,17 @@
 			)
 		)
 		(property "Description" ""
+			(at 59.69 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "HighlightPins" "1,2,3,4,5"
 			(at 59.69 135.89 0)
 			(hide yes)
 			(show_name no)
@@ -12242,6 +12297,17 @@
 				)
 			)
 		)
+		(property "HighlightPins" "5,6"
+			(at 195.58 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "8"
 			(uuid "6c7e80cd-97e6-4003-a278-fad4c0feb563")
 		)
@@ -12329,6 +12395,17 @@
 			)
 		)
 		(property "Description" "4 resistor network, parallel topology"
+			(at 133.35 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "HighlightPins" "5,6"
 			(at 133.35 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -12592,6 +12669,17 @@
 				)
 			)
 		)
+		(property "HighlightPins" "1"
+			(at 43.18 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "f9d4dbe6-eb89-4bed-9168-1f1518fb956b")
 		)
@@ -12747,6 +12835,17 @@
 			)
 		)
 		(property "Description" "4 resistor network, parallel topology"
+			(at 133.35 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "HighlightPins" "5,6,7,8"
 			(at 133.35 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -13120,6 +13219,17 @@
 				)
 			)
 		)
+		(property "HighlightPins" "1"
+			(at 254 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "d5003837-e36e-4610-b3a5-8e26914d5dc3")
 		)
@@ -13268,6 +13378,17 @@
 			)
 		)
 		(property "Description" "Single Power Supply, Single Buffer GATE, CMOS Logic, Level Shifter, SOT-23-5"
+			(at 247.65 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "HighlightPins" "4"
 			(at 247.65 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -13589,6 +13710,17 @@
 			)
 		)
 		(property "Description" "4 resistor network, parallel topology"
+			(at 195.58 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "HighlightPins" "5,6,7,8"
 			(at 195.58 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -14240,6 +14372,17 @@
 				)
 			)
 		)
+		(property "HighlightPins" "2,3,5,7,9"
+			(at 120.65 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "10"
 			(uuid "11edf624-7ef4-4c5b-a9e0-a287b7e9d717")
 		)
@@ -14343,6 +14486,17 @@
 		)
 		(property "Description" ""
 			(at 203.2 156.21 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "HighlightPins" "1"
+			(at 203.2 156.21 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15047,6 +15201,17 @@
 			)
 		)
 		(property "Description" "4 resistor network, parallel topology"
+			(at 195.58 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "HighlightPins" "5,6"
 			(at 195.58 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -15861,6 +16026,17 @@
 				)
 			)
 		)
+		(property "HighlightPins" "5,6,7,8"
+			(at 195.58 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "8"
 			(uuid "88d89312-5236-4da1-95de-90580f4112e4")
 		)
@@ -15949,6 +16125,17 @@
 		)
 		(property "Description" ""
 			(at 67.31 179.07 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "HighlightPins" "1"
+			(at 67.31 179.07 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16287,6 +16474,17 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
+			(at 247.65 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "HighlightPins" "1"
 			(at 247.65 102.87 0)
 			(hide yes)
 			(show_name no)
