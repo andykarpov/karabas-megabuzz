@@ -153,10 +153,10 @@
 
 Ссылки на документацию:
 
-* revA: [Schematics](docs/karabas-megabuzz-revA.pdf), [interactive BOM](docs/karabas-megabuzz-revA-ibom.html)
-* revA1: [Schematics](docs/karabas-megabuzz-revA1.pdf), [interactive BOM](docs/karabas-megabuzz-revA1-ibom.html)
-* revA2: [Schematics](docs/karabas-megabuzz-revA2.pdf), [interactive BOM](docs/karabas-megabuzz-revA2-ibom.html)
-* revA3: [Schematics](docs/karabas-megabuzz-revA3.pdf), [interactive BOM](docs/karabas-megabuzz-revA3-ibom.html)
+* revA: [Schematics](docs/karabas-megabuzz-revA.pdf), [interactive BOM](docs/karabas-megabuzz-revA-ibom.html), карта прозвонки FPGA: [верх](docs/karabas-megabuzz_revA_top_map.png), [низ](docs/karabas-megabuzz_revA_bottom_map.png)
+* revA1: [Schematics](docs/karabas-megabuzz-revA1.pdf), [interactive BOM](docs/karabas-megabuzz-revA1-ibom.html), карта прозвонки FPGA: [верх](docs/karabas-megabuzz_revA1_top_map.png), [низ](docs/karabas-megabuzz_revA1_bottom_map.png)
+* revA2: [Schematics](docs/karabas-megabuzz-revA2.pdf), [interactive BOM](docs/karabas-megabuzz-revA2-ibom.html), карта прозвонки FPGA: [верх](docs/karabas-megabuzz_revA2_top_map.png), [низ](docs/karabas-megabuzz_revA2_bottom_map.png)
+* revA3: [Schematics](docs/karabas-megabuzz-revA3.pdf), [interactive BOM](docs/karabas-megabuzz-revA3-ibom.html), карта прозвонки FPGA: [верх](docs/karabas-megabuzz_revA3_top_map.png), [низ](docs/karabas-megabuzz_revA3_bottom_map.png)
 
 ### Прошивки и ПЗУ для SPI-флешки
 

@@ -154,10 +154,10 @@ Please [read the manual](HOWTO.en.md) how to flash your card with alt tools, lik
 
 Some links to the documentation files:
 
-* revA: [Schematics](docs/karabas-megabuzz-revA.pdf), [interactive BOM](docs/karabas-megabuzz-revA-ibom.html)
-* revA1: [Schematics](docs/karabas-megabuzz-revA1.pdf), [interactive BOM](docs/karabas-megabuzz-revA1-ibom.html)
-* revA2: [Schematics](docs/karabas-megabuzz-revA2.pdf), [interactive BOM](docs/karabas-megabuzz-revA2-ibom.html)
-* revA3: [Schematics](docs/karabas-megabuzz-revA3.pdf), [interactive BOM](docs/karabas-megabuzz-revA3-ibom.html)
+* revA: [Schematics](docs/karabas-megabuzz-revA.pdf), [interactive BOM](docs/karabas-megabuzz-revA-ibom.html), FPGA continuity map: [top](docs/karabas-megabuzz_revA_top_map.png), [bottom](docs/karabas-megabuzz_revA_bottom_map.png)
+* revA1: [Schematics](docs/karabas-megabuzz-revA1.pdf), [interactive BOM](docs/karabas-megabuzz-revA1-ibom.html), FPGA continuity map: [top](docs/karabas-megabuzz_revA1_top_map.png), [bottom](docs/karabas-megabuzz_revA1_bottom_map.png)
+* revA2: [Schematics](docs/karabas-megabuzz-revA2.pdf), [interactive BOM](docs/karabas-megabuzz-revA2-ibom.html), FPGA continuity map: [top](docs/karabas-megabuzz_revA2_top_map.png), [bottom](docs/karabas-megabuzz_revA2_bottom_map.png)
+* revA3: [Schematics](docs/karabas-megabuzz-revA3.pdf), [interactive BOM](docs/karabas-megabuzz-revA3-ibom.html), FPGA continuity map: [top](docs/karabas-megabuzz_revA3_top_map.png), [bottom](docs/karabas-megabuzz_revA3_bottom_map.png)
 
 ### Bitstreams & ROMs to flash into the SPI flash chip
 

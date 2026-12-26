@@ -8,7 +8,9 @@ It is best to start assembling the board with the Spartan.
 After soldering it, check the board with a multimeter.
 Set the multimeter to continuity (diode) mode and put the red probe on ground.
 With the black probe, touch the pads marked in red on the map: [top of revA](docs/karabas-megabuzz_revA_top_map.png) and [bottom of revA](docs/karabas-megabuzz_revA_bottom_map.png).
-There are maps for revA2 too: [top of revA2](docs/karabas-megabuzz_revA2_top_map.png) and [bottom of revA2](docs/karabas-megabuzz_revA2_bottom_map.png).
+There are maps for the other revisions too:
+[top of revA1](docs/karabas-megabuzz_revA1_top_map.png) and [bottom of revA1](docs/karabas-megabuzz_revA1_bottom_map.png), [top of revA2](docs/karabas-megabuzz_revA2_top_map.png) and [bottom of revA2](docs/karabas-megabuzz_revA2_bottom_map.png), [top of revA3](docs/karabas-megabuzz_revA3_top_map.png) and [bottom of revA3](docs/karabas-megabuzz_revA3_bottom_map.png).
+The same pads are highlighted in the interactive BOMs, see the links in the [README](README.md#how-to--documentation).
 All the marked pads should show roughly the same reading.
 A reading of 0 means the ball is probably shorted to ground.
 No reading means the ball probably has not seated. Heat the board again, blow with the hot air gun and nudge the chip.

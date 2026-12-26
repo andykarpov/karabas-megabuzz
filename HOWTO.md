@@ -8,7 +8,9 @@
 После запаивания спартана, желательно прозвонить плату.
 Для этого мультиметр в режиме прозвонки (диодов), красным щупом становимся на землю. 
 А черным щупом тыкаем в пятаки, отмеченные красным цветом на карте прозвонки [верх revA](docs/karabas-megabuzz_revA_top_map.png) и [низ revA](docs/karabas-megabuzz_revA_bottom_map.png).
-Для ревизии revA2 также имеются карты прозвонки: [верх revA2](docs/karabas-megabuzz_revA2_top_map.png) и [низ revA2](docs/karabas-megabuzz_revA2_bottom_map.png)
+Для остальных ревизий также имеются карты прозвонки:
+[верх revA1](docs/karabas-megabuzz_revA1_top_map.png) и [низ revA1](docs/karabas-megabuzz_revA1_bottom_map.png), [верх revA2](docs/karabas-megabuzz_revA2_top_map.png) и [низ revA2](docs/karabas-megabuzz_revA2_bottom_map.png), [верх revA3](docs/karabas-megabuzz_revA3_top_map.png) и [низ revA3](docs/karabas-megabuzz_revA3_bottom_map.png).
+Эти же пятаки подсвечены в интерактивных BOM, ссылки есть в [README](README.ru.md#инструкции-и-документация).
 Все отмеченные пятаки должны показывать примеро одинаковые показания.
 Если звонится в 0 - значит, вероятно, шар имеет КЗ с землей.
 Если не звонится - значит, вероятно, шар не сел. Нужно еще раз подогреть плату, подуть феном, качнуть камень.
