@@ -9979,6 +9979,17 @@
 				)
 			)
 		)
+		(property "HighlightPins" "1"
+			(at 224.79 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "4a1605d9-6c11-42eb-8137-4d1fc8a879bb")
 		)
@@ -10396,6 +10407,17 @@
 				)
 			)
 		)
+		(property "HighlightPins" "2"
+			(at 76.2 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "8b9d6ac4-e7e3-4e69-98a9-1184d637a704")
 		)
@@ -10699,6 +10721,17 @@
 			)
 		)
 		(property "Description" ""
+			(at 39.37 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "HighlightPins" "1"
 			(at 39.37 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -11421,6 +11454,17 @@
 				)
 			)
 		)
+		(property "HighlightPins" "1"
+			(at 39.37 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "f9d4dbe6-eb89-4bed-9168-1f1518fb956b")
 		)
@@ -11832,6 +11876,17 @@
 				)
 			)
 		)
+		(property "HighlightPins" "1"
+			(at 254 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "d5003837-e36e-4610-b3a5-8e26914d5dc3")
 		)
@@ -11980,6 +12035,17 @@
 			)
 		)
 		(property "Description" "Single Power Supply, Single Buffer GATE, CMOS Logic, Level Shifter, SOT-23-5"
+			(at 247.65 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "HighlightPins" "4"
 			(at 247.65 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -12700,6 +12766,17 @@
 				)
 			)
 		)
+		(property "HighlightPins" "2,3,4,5,6,7,8,9"
+			(at 204.47 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "20"
 			(uuid "8f5fa6f1-0f9b-4fa7-84e2-ebe761237d4b")
 		)
@@ -12986,6 +13063,17 @@
 				)
 			)
 		)
+		(property "HighlightPins" "2,3,5,7,9"
+			(at 116.84 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "10"
 			(uuid "11edf624-7ef4-4c5b-a9e0-a287b7e9d717")
 		)
@@ -13089,6 +13177,17 @@
 		)
 		(property "Description" ""
 			(at 203.2 156.21 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "HighlightPins" "1"
+			(at 203.2 156.21 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13881,6 +13980,17 @@
 				)
 			)
 		)
+		(property "HighlightPins" "1"
+			(at 92.71 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "47c03736-5c2d-4c6f-9f04-b82d2e9ad6c5")
 		)
@@ -14443,6 +14553,17 @@
 				)
 			)
 		)
+		(property "HighlightPins" "2,3,4,5,6,7,8,9"
+			(at 204.47 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "20"
 			(uuid "8837f4c6-34cd-4df0-9e38-45481891ca52")
 		)
@@ -14892,6 +15013,17 @@
 				)
 			)
 		)
+		(property "HighlightPins" "2,3,4,5,6,7,8,9"
+			(at 153.67 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "20"
 			(uuid "e5e95eb1-d964-4ceb-b90f-723b468fd58b")
 		)
@@ -15095,6 +15227,17 @@
 		)
 		(property "Description" ""
 			(at 62.23 179.07 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "HighlightPins" "1"
+			(at 62.23 179.07 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15433,6 +15576,17 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
+			(at 247.65 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "HighlightPins" "1"
 			(at 247.65 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -15897,6 +16051,17 @@
 			)
 		)
 		(property "Description" "Octal BUS Transceivers, 3-State outputs"
+			(at 153.67 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "HighlightPins" "2,3,4,5,6,7,8,9"
 			(at 153.67 100.33 0)
 			(hide yes)
 			(show_name no)
